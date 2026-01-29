@@ -47,7 +47,7 @@ The final template merges results into a single document.
 
 Output parser (StrOutputParser) converts LLM responses to string.
 
-🔹 Code Example
+<!-- 🔹 Code Example
 from langchain_community.llms import Ollama 
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
@@ -93,7 +93,7 @@ text = """Linear Regression"""
 
 # Run the chain
 result = chain.invoke({"text": text})
-print(result)
+print(result) -->
 
 🔹 Sample Output
 Notes:
