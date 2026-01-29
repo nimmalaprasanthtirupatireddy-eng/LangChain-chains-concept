@@ -2,6 +2,11 @@ Multi-Task Text Processing with Ollama & LangChain
 
 This project demonstrates how to generate notes and quiz questions from text in parallel using multiple LLM chains and merge the results into a formatted document. The implementation uses LangChain’s RunnableParallel with Ollama LLM.
 
+
+Here you can found pdf of this chains:
+C:\Users\nimma\OneDrive\Desktop\Chains\LangChain-chains-concept\Chains in LangChain.pdf
+
+
 Features
 
 Generate short notes from a given text
